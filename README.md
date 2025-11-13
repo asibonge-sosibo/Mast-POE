@@ -6,7 +6,7 @@
 **Student Number:** ST10471478
 ---
 
-## 🔧 Change Log (from Part 2 → Part 3)
+##  Change Log (from Part 2 → Part 3)
 
 | Change | Description | Reason |
 |--------|--------------|--------|
@@ -19,7 +19,7 @@
 
 ---
 
-## 💻 New Features Implemented
+##  New Features Implemented
 
 ### 1. Average Price Calculation
 Average price is calculated dynamically per course using a **for...of loop**.
